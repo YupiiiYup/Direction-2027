@@ -5,7 +5,7 @@
    ========================================================= */
 const CONFIG = {
   // Verrouillage anti-triche (heure de Paris, 31 décembre 2026 à 00h00)
-  lockEnabled: true,
+  lockEnabled: false,
   unlockDate: "2026-12-31T00:00:00+01:00",
 
   // Numéro international sans '+' (ex: "33612345678"), ou "" pour choisir le contact à l'envoi
